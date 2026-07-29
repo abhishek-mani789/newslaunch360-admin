@@ -1,0 +1,6 @@
+{
+  "name": "NewsLaunch 360 Admin Panel",
+  "description": "Foundation for NewsLaunch 360 Admin Panel featuring Next.js 15, Clean Architecture, Role-Based Firebase Authentication, Firestore, and Dark/Light mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
